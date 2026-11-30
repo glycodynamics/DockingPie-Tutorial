@@ -461,10 +461,6 @@ docking predictions.
 This tutorial is based on the tutorial created by the authors of the DockingPie
 program [2].
 
-This workshop is supported by an Institutional Development Award (IDeA) from the
-National Institute of General Medical Sciences of the US National Institutes of
-Health under award number **P20GM130460**.
-
 ---
 
 ## Author
